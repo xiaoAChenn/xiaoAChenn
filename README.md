@@ -16,7 +16,7 @@
 
 Hey, I'm **AChen (`xiaoAChenn`)** — an AI application & full-stack developer focused on **local-first AI workbenches**, **multi-agent systems**, and **quiet, practical software**.
 
-你好，我是 **小陈（xiaoAChenn）**，专注于 **AI 应用与智能体工程、全栈 Web 与极简实用工具**，偏好隐私优先、开箱即用的本地工具体验。
+你好，我是 **小宸（xiaoAChenn）**，专注于 **AI 应用与智能体工程、全栈 Web 与极简实用工具**，偏好隐私优先、开箱即用的本地工具体验。
 
 <p align="left">
   <a href="https://github.com/xiaoAChenn?tab=repositories">
