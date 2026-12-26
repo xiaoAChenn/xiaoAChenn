@@ -44,6 +44,13 @@ Hey, I'm **AChen (`xiaoAChenn`)** — an AI application & full-stack developer f
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/xiaoAChenn/LeonPin"><strong>LeonPin · 来拼</strong></a><br/>
+      100% offline Android photo &amp; live collage app with on-device ONNX auto-cutout, freeform grids, layer occlusion, and HD MP4/GIF export — zero network permissions.<br/>
+      <sub>离线 Android 拼图与端侧 ONNX 自动抠图应用 · <code>Kotlin</code> <code>Jetpack Compose</code> <code>ONNX</code> <code>Android</code></sub>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/xiaoAChenn/muse-swap-workbench"><strong>muse-swap-workbench</strong></a><br/>
       Local-first AI video character-swapping workbench with dual AI engines, automated packager, and portable packaging.<br/>
